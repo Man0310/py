@@ -1,0 +1,12 @@
+import math
+
+def prime():
+    print("---Prime or Not---")
+    num=int(input("Enter the number- "))
+    for i in range(2,int(num/2+1)):
+        if (num%i==0):
+            return print("Not Prime")
+
+    return print("prime")
+
+prime()

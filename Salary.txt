@@ -1,0 +1,16 @@
+print("Gross Salary Calculator")
+
+bs = float(input("Enter Basic Salary (BS): "))
+
+da = 0.70 * bs     
+ta = 0.30 * bs      
+hra = 0.10 * bs     
+
+gross_salary = bs + da + ta + hra
+
+print("\n--- Salary Details ---")
+print("Basic Salary:", bs)
+print("Dearness Allowance (DA):", da)
+print("Travel Allowance (TA):", ta)
+print("House Rent Allowance (HRA):", hra)
+print("Gross Salary:", gross_salary)

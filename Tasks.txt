@@ -1,0 +1,22 @@
+Tasks = []
+
+Tasks.append("read a book")
+print(Tasks)
+
+Tasks.append("Write a code")
+print(Tasks)
+
+Tasks.append("Clean the house")
+print(Tasks)
+
+Tasks.append("Take a nap")
+print(Tasks)
+
+Tasks.remove("Write a code")
+print(Tasks)
+
+Tasks.sort()
+
+Tasks.pop(1)
+
+print(Tasks)

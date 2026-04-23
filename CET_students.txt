@@ -1,0 +1,24 @@
+CET_students = {"Alice", "Bob", "Charlie", "David"}
+JEE_students = {"Charlie", "David", "Eve", "Frank"}
+NEET_students = {"Alice", "Frank", "Grace", "Hannah"}
+
+all_students = CET_students | JEE_students | NEET_students
+print("\nStudents enrolled in at least one exam:", all_students)
+
+cet_jee_common = CET_students & JEE_students
+print("\nStudents enrolled in both CET and JEE:", cet_jee_common)
+
+jee_neet_common = JEE_students & NEET_students
+print("\nStudents enrolled in both JEE and NEET:", jee_neet_common)
+
+cet_not_in_jee = CET_students - JEE_students
+print("\nStudents enrolled in CET but not in JEE:", cet_not_in_jee)
+
+cet_neet_exclusive = CET_students ^ NEET_students
+print("\nStudents enrolled in either CET or NEET but not both:", cet_neet_exclusive)
+
+student_name = input("\nEnter student name to check enrollment: ")
+if student_name in all_students:
+    print(f"{student_name} is enrolled in at least one exam.")
+else:
+    print(f"{student_name} is not enrolled in any exam.")

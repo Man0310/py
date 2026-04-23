@@ -1,0 +1,15 @@
+set_jee={10,28,37,50}
+set_neet={10,43,67,89,90}
+set_cet={10,67,28,54,73,38}
+print('Original: ')
+print(' Jee:', set_jee)
+print(' Neet:', set_neet)
+print(' Cet:', set_cet)
+set_union=set_jee.union(set_cet)
+print(' Union:', set_union)
+set_diff=set_neet.difference(set_jee)
+print(' Diff:', set_diff)
+set_symmetric=set_neet.difference(set_cet)
+print(' Symmetric:',set_symmetric)
+set_intersection=set_neet.intersection(set_cet)
+print('Intersection:',set_intersection)

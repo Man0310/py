@@ -1,0 +1,36 @@
+roll={}
+def addelement():
+    rollno= int(input("Enter Roll Number:"))
+    name= input("Enter Name:")
+    rank= int(input("Enter Rank:"))
+    if rollno in roll:
+        print("Already Exists")
+    else:
+        roll[rollno]={"name":name, "rank":rank}
+
+def display():
+    for i, data in roll.items():
+        for x in data:
+            print(x, data[x])
+
+def delete():
+    rollno= int(input("Enter Roll Number to delete:"))
+    if rollno in roll:
+        roll.pop(rollno)
+
+print("Enter choice")
+print("1. Add")
+print("2. Delete")
+print("3. Display")
+while(True):
+    ch=int(input("Enter choice"))
+    match(ch):
+        case 1: addelement();
+        case 2: delete();
+        case 3: display();
+        case 4: break;
+        case _: print("invalid")
+
+addelement()
+display()
+delete()
